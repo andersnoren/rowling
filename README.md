@@ -1,5 +1,14 @@
 # Rowling
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/rowling?label=WordPress.org)](https://wordpress.org/themes/rowling/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/rowling)](https://wordpress.org/themes/rowling/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/rowling)](https://wordpress.org/support/theme/rowling/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.4+](https://img.shields.io/badge/PHP-5.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-rowling.andersnoren.se-1f1f1f)](https://rowling.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=rowling)
+
 Rowling is a clean, simple and elegant magazine theme for WordPress. It features a responsive design, great typography, Block Editor support, social menu support, custom accent color support, custom logo support, gallery post format support, and editor styles.
 
 ![Rowling](https://github.com/andersnoren/rowling/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Rowling is a clean, simple and elegant magazine theme for WordPress. It features
 You can download the latest stable release of Rowling [from WordPress.org](https://wordpress.org/themes/rowling/).
 
 ## Installing Rowling
-1. Download the latest stable version of Rowling through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Rowling”. You can also download it from [WordPress.org](https://wordpress.org/themes/rowling/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
